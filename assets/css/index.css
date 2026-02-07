@@ -1,0 +1,44 @@
+/* Tipografìa */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body, input, button, select, textarea {
+    font-family: 'Inter', sans-serif;
+}
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.fondo {
+    background-image: url('../img/backgroundinicio.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.btn-inicio {
+    background: linear-gradient(135deg, #550443, #a21f7b);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 50px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 200px; 
+}
+
+.btn-inicio:hover {
+    background: linear-gradient(135deg, #a21f7b, #550443);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    color: #fff;
+}

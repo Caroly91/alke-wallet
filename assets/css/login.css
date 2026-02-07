@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body.form-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    background: linear-gradient(180deg, #5960e9, #8b61ab);
+    font-family: 'Inter', sans-serif;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 50px;
+}
+
+
+.form-page .card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 18px;
+}
+
+/* Título */
+.form-page h2 {
+    color: #550443;
+    font-weight: 700;
+}
+
+/* Labels */
+.form-page .form-label {
+    color: #6a1b5c;
+    font-weight: 500;
+}
+
+/* Inputs */
+.form-page .form-control {
+    border-radius: 10px;
+    border: 1px solid #d1c4e9;
+}
+
+.form-page .form-control:focus {
+    border-color: #a21f7b;
+    box-shadow: 0 0 0 0.15rem rgba(162, 31, 123, 0.25);
+}
+
+/* HR */
+.form-page hr {
+    border-top: 1px solid #e1bee7;
+}
+
+/* Botones */
+.card-body .btn {
+    background: linear-gradient(135deg, #550443, #a21f7b);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-body .btn:hover {
+    background: linear-gradient(135deg, #a21f7b, #550443);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    text-decoration: none;
+}

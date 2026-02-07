@@ -1,0 +1,190 @@
+/* Tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body,
+input,
+button,
+select,
+textarea {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #3f0555, #a21f7b);
+    z-index: 1050; /* Por encima del fondo */
+}
+
+/* Offcanvas */
+.offcanvas {
+    background-color: rgba(0, 0, 0, 0.75); /* Semitransparente para ver fondo */
+    color: #fff;
+}
+
+.offcanvas .nav-link {
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.offcanvas .nav-link:hover {
+    color: #a21f7b;
+}
+
+.offcanvas .btn-close {
+    filter: invert(1); 
+}
+
+/* Tarjeta de crédito */
+.tarjeta-credito {
+    background: linear-gradient(135deg, #550443, #a21f7b);
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+    cursor: pointer;
+}
+
+.tarjeta-credito:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta-credito .card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.tarjeta-credito .card-text {
+    font-size: 0.95rem;
+}
+
+.tarjeta-credito #saldo {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.tarjeta-credito .card-logo {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 50px;
+    object-fit: contain;
+    z-index: 10;
+}
+
+.tarjeta-credito .card-alke {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 60px;
+    object-fit: contain;
+    z-index: 10;
+    opacity: 0.85;
+}
+
+/* Usuario conectado */
+#usuario-nombre {
+    position: relative;
+    margin-top: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+/* Botones del menú */
+.menu-card {
+    border-radius: 18px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.menu-btn {
+    background: linear-gradient(135deg, #550443, #a21f7b);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.menu-btn:hover {
+    background: linear-gradient(135deg, #a21f7b, #550443);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Contenedores */
+.container.mt-5 {
+    margin-bottom: 120px;
+}
+
+/* Fondo de la página background */
+body {
+    min-height: 100vh;
+    padding-top: 120px; 
+    background-image: url('../img/menualke.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.fondo {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+/* Footer */
+footer.footer-wallet {
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+
+footer .container-fluid {
+    background-color: #111 !important;
+    border-top: 3px solid #a21f7b;
+}
+
+footer a {
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+footer a:hover {
+    color: #a21f7b;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .tarjeta-credito .card-logo {
+        width: 40px;
+    }
+
+    .tarjeta-credito .card-alke {
+        width: 50px;
+    }
+
+    #saldo {
+        font-size: 1.7rem;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+    }
+}
